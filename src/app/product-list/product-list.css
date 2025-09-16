@@ -1,0 +1,12 @@
+.todo{
+    background-color: rgb(238, 123, 224);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+h1, h2, h3, h4{
+    color: rgb(255, 247, 235);
+}
+div{
+    background-color: rgb(171, 92, 246);
+}

@@ -1,0 +1,12 @@
+<div class="container-fluid todo">
+<h1 class="container p-4">Catálogo de peluches</h1>
+
+@for (producto of productos; track producto.id) {
+    <div class="container p-4">
+      <img [src]="'assets/' + producto.imagen" alt="{{ producto.nombre }}" width="400">
+      <h2>{{ producto.nombre }}</h2>
+      <h3>Precio: {{ producto.precio }} MXN</h3>
+      <h4>{{ producto.descripcion }}</h4>
+    </div>
+  }
+</div>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<productos>
+
+	<producto>
+		<id>1</id>
+		<nombre>Peluche de Mang, coleccion BT21</nombre>
+		<precio>200</precio>
+		<descripcion>Peluche de bt21, personaje mang nueva version sin mascara, mide 60 cm de alto</descripcion>
+		<imagen>mang.png</imagen>
+	</producto>
+	<producto>
+		<id>2</id>
+		<nombre>Rata</nombre>
+		<precio>400</precio>
+		<descripcion>Peluche del videojuego pizza tower de una rata tonta, mide 50 cm de alto</descripcion>
+		<imagen>rata.png</imagen>
+	</producto>
+	<producto>
+		<id>3</id>
+		<nombre>Pusheen gigante</nombre>
+		<precio>1000</precio>
+		<descripcion>Peluche de personaje pusheen tamano kingsize, mide 100 cm de alto</descripcion>
+		<imagen>pusheen.png</imagen>
+	</producto>
+	<producto>
+		<id>4</id>
+		<nombre>Pinguino mariachi</nombre>
+		<precio>300</precio>
+		<descripcion>Peluche de pinguino vestido de mariachi con una guitarra, mide 20 cm de alto</descripcion>
+		<imagen>pinguino.png</imagen>
+	</producto>
+	<producto>
+		<id>5</id>
+		<nombre>Conejo copito</nombre>
+		<precio>200</precio>
+		<descripcion>Peluche con forma de conejo con orejas de fresa o naranja, mide 40 cm de alto</descripcion>
+		<imagen>conejo.png</imagen>
+	</producto>
+</productos>

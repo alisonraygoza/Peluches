@@ -1,0 +1,37 @@
+
+<div class="container-fluid todo">
+    <h2 class="text-xl font-bold mb-4">Carrito</h2>
+    @if (carrito().length === 0){
+        <h4>Tu carrito esta vacio</h4>
+        
+    } @else{
+        <ul class="space-y-2">
+            @for(producto of carrito(); track producto.id){
+                <li class="p-3 border-top flex justify-between items-center">
+                    <span> <h4>{{producto.nombre}} - {{producto.precio | currency}} </h4></span><br>
+                    <button class="bg-danger text-white px-2 py-1 rounded" (click)="quitar(producto.id)">
+                        Quitar producto
+                    </button>
+                </li>
+            }
+        </ul>
+
+        <div class="mt-4 fw-semibold">
+            <h4>
+            Total: {{total() | currency}}
+            </h4>
+        </div>
+
+        <button class="mt-2 bg-info text-white px-4 py-2 rounded" (click)="vaciar()">
+            Vaciar carrito
+        </button>
+    }
+    <br>
+    <button
+    class="mt-2 bg-primary text-white px-4 py-2 rounded"
+    (click)="exportarXML()">
+    Exportar Recibo XML
+    </button>
+    <br>
+    <a [routerLink]="['']"><h3>Ver Catalogo</h3></a>
+</div>

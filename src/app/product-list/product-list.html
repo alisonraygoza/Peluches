@@ -7,6 +7,10 @@
       <h2>{{ producto.nombre }}</h2>
       <h3>Precio: {{ producto.precio }} MXN</h3>
       <h4>{{ producto.descripcion }}</h4>
+      <button class="bg-primary text-white px-2 py-1 rounded" (click)="agregar(producto)">
+        Agregar producto
+      </button>
     </div>
   }
+  <a [routerLink]="['/carrito']"><h3>Ver carrito de compras</h3></a>
 </div>
